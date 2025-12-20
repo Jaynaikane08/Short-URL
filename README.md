@@ -78,4 +78,4 @@ Short URL: https://tinyurl.com/aB3dE9Xq
 - Add URL expiry feature
 
 ## Author
-Jay Naikane
+Jayendrasingh Naikane
